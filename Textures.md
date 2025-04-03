@@ -1,5 +1,7 @@
 # Immersion and Theme
 The goal for texturing was to use textures that evoked a grittier dungeon-like atmosphere to the map. The general theme was a medieval castle. To immerse the player, it was important that all of the textures seemed like they could be used cohesively in a real life space. Additionally, the textures needed to be applicable to the same time period of architecture. Many wads that worked for castles do not work for the _same_ castle.
+<img width="769" alt="Texture2" src="https://github.com/user-attachments/assets/20cc036a-3ad7-4506-9206-62528e7b2824" />
+
 
         Add a (unlit!) screenshot of a section of the map that particularly evokes the theme.
         Add a sentence or two that refers to the screenshot explaining how the specific texture work is evoking the theme.
